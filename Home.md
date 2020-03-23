@@ -21,4 +21,7 @@ Welcome to the simonaendertstaendigmeinung wiki!
   * stealht modus (in combat phase...it's possible to avoid detection and combat)
   * crafting system: magic gems to upgrade items (special effects)
 
+=== Multiplayer ===
+  ? 
+  * lan modus 
 
