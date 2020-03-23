@@ -11,5 +11,6 @@ Welcome to the simonaendertstaendigmeinung wiki!
   * automatic generated Quests / Story-bits 
   * randomized Items
   * Village-Spawnpoint like in Diablo games, without enemies. 
+  * No permadeath, if player is killed he respanws in village
 
 
