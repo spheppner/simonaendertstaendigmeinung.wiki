@@ -24,4 +24,5 @@ Welcome to the simonaendertstaendigmeinung wiki!
 === Multiplayer ===
   ? 
   * lan modus 
+  * multi-player in mini-games, main campaign stays for solo-player
 
