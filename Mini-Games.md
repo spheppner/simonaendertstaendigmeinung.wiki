@@ -11,11 +11,14 @@ Instead of AI, ideally an idle human player shall be offered the opportunity to 
 
 ## API
 main game gives those parameters to minigame:
+
 hero hp : integer
 
 
 minigame returns those values:
 
 Survived: boolean
-hp_loss: integer
+hp: integer
+score of minigame --> main game calculates reward
+
 
