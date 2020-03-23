@@ -11,6 +11,7 @@ Welcome to the simonaendertstaendigmeinung wiki!
   * Character can have Allies (summoned or pets)
   * NPC with Quests
   * automatic generated Quests / Story-bits 
+    * cut-scenes (films)
   * randomized Items
   * Village-Spawnpoint like in Diablo games, without enemies. 
   * No permadeath, if player is killed he respanws in village
