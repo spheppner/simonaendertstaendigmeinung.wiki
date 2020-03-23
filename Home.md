@@ -15,5 +15,6 @@ Welcome to the simonaendertstaendigmeinung wiki!
   * No permadeath, if player is killed he respanws in village
   * exploring: turn-based
   * combats: simultanious turn ( planning phase and execution phase ) 
+  * stealht modus (in combat phase...it's possible to avoid detection and combat)
 
 
