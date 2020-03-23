@@ -7,6 +7,7 @@ Welcome to the simonaendertstaendigmeinung wiki!
   * Dungeons are random-generated
   * 2D
   * (single) Character Developement (Skilltree)
+  * character classes are attribute based. starting class gives you start attributes and starting skills
   * Character can have Allies (summoned or pets)
   * NPC with Quests
   * automatic generated Quests / Story-bits 
