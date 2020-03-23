@@ -16,5 +16,6 @@ Welcome to the simonaendertstaendigmeinung wiki!
   * exploring: turn-based
   * combats: simultanious turn ( planning phase and execution phase ) 
   * stealht modus (in combat phase...it's possible to avoid detection and combat)
+  * crafting system: magic gems to upgrade items (special effects)
 
 
