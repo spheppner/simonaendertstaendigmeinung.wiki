@@ -12,6 +12,7 @@ Welcome to the simonaendertstaendigmeinung wiki!
   * NPC with Quests
   * automatic generated Quests / Story-bits 
     * cut-scenes (films)
+  * mini-games: open locks/ gambling / dialogs ... can be seperate mini-games
   * randomized Items
   * Village-Spawnpoint like in Diablo games, without enemies. 
   * No permadeath, if player is killed he respanws in village
