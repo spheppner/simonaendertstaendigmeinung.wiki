@@ -3,6 +3,7 @@ Welcome to the simonaendertstaendigmeinung wiki!
 === Design Document ===
 
   * Dungeon exploring
+  * theme: classic sword and magic fantasy based ( like dungeon crawl ) 
   * Dungeons are random-generated
   * 2D
   * (single) Character Developement (Skilltree)
